@@ -1,0 +1,4 @@
+.debug * { outline: 2px solid #ff7b72; }
+
+.page     { padding: 16px; overflow-x: auto; border: 2px solid #30363d; }
+.too-wide { width: 130%; background: #da363355; }
